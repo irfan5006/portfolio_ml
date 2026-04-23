@@ -3,7 +3,7 @@
 import { motion, AnimatePresence } from "framer-motion";
 import { useInView } from "react-intersection-observer";
 import { useState } from "react";
-import { Github, ExternalLink, TrendingUp, ChevronDown, ChevronUp } from "lucide-react";
+import { GitBranch, ExternalLink, TrendingUp, ChevronDown, ChevronUp } from "lucide-react";
 
 const projects = [
   {
@@ -111,7 +111,7 @@ function ProjectCard({ project, index, inView }: { project: typeof projects[0]; 
             whileTap={{ scale: 0.9 }}
             title="View on GitHub"
           >
-            <Github className="w-4 h-4" />
+            <GitBranch className="w-4 h-4" />
           </motion.a>
           <button
             className="w-8 h-8 rounded-lg glass flex items-center justify-center text-slate-400"
@@ -224,7 +224,7 @@ export default function Projects() {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 text-cyan-400 text-sm mt-3 hover:text-cyan-300 transition-colors"
             >
-              <Github className="w-4 h-4" />
+              <GitBranch className="w-4 h-4" />
               Follow on GitHub
               <ExternalLink className="w-3 h-3" />
             </a>

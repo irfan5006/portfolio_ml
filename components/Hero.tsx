@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { motion } from "framer-motion";
-import { ChevronDown, ExternalLink, Github } from "lucide-react";
+import { ChevronDown, ExternalLink, GitBranch } from "lucide-react";
 import dynamic from "next/dynamic";
 
 const BrainScene = dynamic(() => import("./three/BrainScene"), {
@@ -65,7 +65,7 @@ const containerVariants = {
 
 const itemVariants = {
   hidden: { y: 30, opacity: 0 },
-  visible: { y: 0, opacity: 1, transition: { duration: 0.7, ease: "easeOut" } },
+  visible: { y: 0, opacity: 1, transition: { duration: 0.7 } },
 };
 
 export default function Hero() {
@@ -181,7 +181,7 @@ export default function Hero() {
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
               >
-                <Github className="w-4 h-4" />
+                <GitBranch className="w-4 h-4" />
                 GitHub
               </motion.a>
             </motion.div>
